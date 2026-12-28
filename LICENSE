@@ -1,0 +1,28 @@
+son-net — custom licence
+
+Copyright (c) 2026 Kerian Varaine
+
+This is technically art. It is not open source under an OSI/FSF-approved
+licence, and it is not "all rights reserved, do not touch" either.
+
+Permission is granted to use, copy, modify, and share this work — steal it,
+make it better — provided that:
+
+1. Attribution: give a clear reference to the original work and author
+   wherever the work, or a substantial derivative of it, is presented or
+   distributed (e.g. "based on son-net by Kerian Varaine").
+2. No outright theft: do not present the work, or derivatives of it, as
+   solely your own creation.
+3. Non-commercial: commercial use requires the author's prior written
+   permission.
+4. This notice must be included in all copies or substantial portions of
+   the work.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+FROM USE OF THE WORK.
+
+Third-party components remain under their own licences — see
+THIRD_PARTY_NOTICES.md.
