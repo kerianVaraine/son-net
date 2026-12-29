@@ -2,8 +2,15 @@
 
 - Read `PLAN.md` (your task Tn) and `LEARNINGS.md` **before** writing code.
   Do not re-research anything already answered in LEARNINGS.md.
-- Step 0 of every dispatch: run `adb devices` (full path in LEARNINGS.md).
-  The user can plug in a real Android phone for hardware verification on request.
+  NOTE: `LEARNINGS.md` is **local-only by design** (gitignored, removed from
+  the public repo in the 2026-12-29 security scrub). On a fresh clone it will
+  be absent — that is expected, not an error: proceed from `PLAN.md` +
+  `README-SLOPBOTS.md` and create the file locally when the notes protocol
+  (below) requires an entry.
+- Step 0 of every dispatch: run `adb devices` (full path in LEARNINGS.md; if
+  LEARNINGS.md is absent, ask / use `adb` from PATH or the Android SDK
+  platform-tools). The user can plug in a real Android phone for hardware
+  verification on request.
 - Implement only your assigned task. No side refactors, no extra features.
 - **README.md is human-authored — DO NOT EDIT IT, ever.** It is the public
   front page of the repo. All agent documentation changes go in
