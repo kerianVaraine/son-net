@@ -43,7 +43,9 @@ LEARNINGS.md
 # Owner icon experiments (untracked working files)
 wifi_speaker_icon*
 
-# Release signing secrets (keystore itself lives outside the repo)
+# Release signing secrets (gitignored dir in project root — NEVER commit,
+// never force-add; losing the keystore = existing installs can't update)
+sonify-release/
 key.properties
 *.jks
 *.keystore
