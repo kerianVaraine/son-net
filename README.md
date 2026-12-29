@@ -3,7 +3,7 @@ sonification of mobile device radio signals
 
 in progress piece using your mobiles wifi, bluetooth and cell radio detections to drive synth parameters. to be consumed solo with headphones, but some fun can be had if multiple people have it running in the same space with mobile hotspot turned on.
 
-we are surrounded by all sorts of electromagnetic signals, and I think they sound cool (electomagnetic landscape no.2 soundcloud link here), but I thought they could also be used to drive synth parameters, so here we are.
+we are surrounded by all sorts of electromagnetic signals, and I think they sound cool [electomagnetic landscape no.4](https://soundcloud.com/kerian-varaine/electromagnetic-landscape-no-4), but I thought they could also be used to drive synth parameters, so here we are.
 
 *TEXT TODO: proper art wank*
 
@@ -13,7 +13,7 @@ to start: select the radios you want to listen too, tap start. should be good to
 
 This was created by me and the slopbots named Muse ember 1.1 and Deepseek Flash v4 in Openchamber. For coding agent readme, see README-SLOPBOTS.md
 
-It uses the FAUST dsp language for synthesis(link to GRAME website), along with their MCP server for the slopbots to work with. I was surprised at how far they have come to generating faust code.
+It uses the [FAUST](https://faust.grame.fr/) dsp language for synthesis, along with their [MCP server](https://github.com/grame-cncm/faust-agent-kit) for the slopbots to work with. I was surprised at how far they have come to generating faust code. Flutter for the front end.
 
 NEXT STEPs: 
 sound design - get the mobile app to speak OSC or midi and get the sound design right on the laptop before pushing to app. Likely draft in Pure Data  and convert to Faust, or keep working with Faust. explore other synthesis types, even sample based ones.
