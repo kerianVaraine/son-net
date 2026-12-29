@@ -7,6 +7,8 @@ we are surrounded by all sorts of electromagnetic signals, and I think they soun
 
 *TEXT TODO: proper art wank*
 
+to start: select the radios you want to listen too, tap start. should be good to go?
+
 **permissions** are asked for on first load are to get access to the recievers on your device, and for it to run in the background. It asks for Bluetooth Scan/Connect, Nearby Wi-Fi, Precise Location and Notifications.
 
 This was created by me and the slopbots named Muse ember 1.1 and Deepseek Flash v4 in Openchamber. For coding agent readme, see README-SLOPBOTS.md
